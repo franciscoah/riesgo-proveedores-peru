@@ -54,4 +54,4 @@ Los datos originales no están aquí por su tamaño. Se descargan de sus fuentes
 
 Los scripts conservan la numeración del proyecto; faltan los que correspondían a pruebas descartadas. Esperan los datos originales en una carpeta `data/`.
 
-**Privacidad.** Cada proveedor figura con un código en lugar de su RUC. Es una seudonimización, no una anonimización: alguien podría volver a identificar a un proveedor al cruzar las fuentes públicas. No uses estos datos para señalar empresas.
+**Privacidad.** Cada proveedor figura con un código en lugar de su RUC. Es una seudonimización.
