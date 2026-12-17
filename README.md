@@ -55,11 +55,3 @@ Los datos originales no están aquí por su tamaño. Se descargan de sus fuentes
 Los scripts conservan la numeración del proyecto; faltan los que correspondían a pruebas descartadas. Esperan los datos originales en una carpeta `data/`.
 
 **Privacidad.** Cada proveedor figura con un código en lugar de su RUC. Es una seudonimización, no una anonimización: alguien podría volver a identificar a un proveedor al cruzar las fuentes públicas. No uses estos datos para señalar empresas.
-
-## Límites
-
-La evidencia sobre el aporte de las ofertas es preliminar. Los periodos de prueba se solapan en parte, el registro de sanciones no está completo para los años antiguos y no se compararon otros algoritmos. El detalle está en el artículo.
-
-## Uso de inteligencia artificial
-
-Se usó Claude (Anthropic) en la redacción, el código, los análisis y las figuras. La narración del video usa una voz sintética.
